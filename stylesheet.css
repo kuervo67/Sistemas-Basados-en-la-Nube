@@ -53,24 +53,6 @@ main {
     border: 2px solid #30363d;
 }
 
-article {
-    flex: 1;
-}
-
-article h2 {
-    color: #58a6ff;
-    margin-top: 0;
-}
-
-article p {
-    line-height: 1.6;
-    margin: 8px 0;
-}
-
-article p strong {
-    color: #ffffff;
-}
-
 .card:hover {
     cursor: pointer;
     background-color: #21262d; 
